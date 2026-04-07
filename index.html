@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        input{
+            border: 1 px solid #8d6e63;
+            background: transparent;
+            border-radius: 20px;
+            padding:  5px 15px;
+            width: 100%;
+            outline: none;
+        }
+   fieldset {
+            border: 1px solid #8d6e63;
+            border-radius: 20px;
+            padding: 0 10px 10px 10px;
+            margin-top: 10px;
+        }
+        legend {
+            padding: 0 5px;
+            font-size: 12px;
+            color: #8d6e63;
+        }
+    </style>
+</head>
+<body class="bg-[#f5f5f5] font-sans">
+
+    <header class="bg-[#432818] text-[#f4d58d] p-4 text-center text-xl font-bold flex justify-center items-center gap-2">
+        <span>☕</span>Coffe Masters
+    </header>
+
+    <div class="max-w-5xl mx-auto p-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-[#ede0d4] p-6 rounded-lg shadow-sm">
+                <h2 class="text-[#8d6e63] font-bold mb-4 uppercase">Items</h2>
+
+                <div class="bg-[#ede0d4] p-6 rounded-lg shadow-sm">
+                <h2 class="text-[#8d6e63] font-bold mb-4 uppercase">Items</h2>
+                
+                <div class="space-y-4">
+                    <div class="grid grid-cols-[30px_1fr_80px] border-b border-[#d6ccc2] pb-2">
+                        <span class="font-bold">1x</span>
+                        <div>
+                            <p class="font-bold">Cappuccino</p>
+                            <p class="text-xs text-gray-500">Light Foam</p>
+                        </div>
+                        <span class="text-right font-bold">$6.00</span>
+                    </div>
+
+                    <div class="grid grid-cols-[30px_1fr_80px] border-b border-[#d6ccc2] pb-2">
+                        <span class="font-bold">1x</span>
+                        <div>
+                            <p class="font-bold">Cappuccino</p>
+                            <p class="text-xs text-gray-500">Almond Milk</p>
+                            <p class="text-xs text-gray-500">Double Espresso Shot</p>
+                        </div>
+                        <span class="text-right font-bold">$7.90</span>
+                    </div>
+
+                    <div class="grid grid-cols-[30px_1fr_80px] pb-2">
+                        <span class="font-bold">1x</span>
+                        <div>
+                            <p class="font-bold">Croissant</p>
+                            <p class="text-xs text-gray-500">Butter</p>
+                        </div>
+                        <span class="text-right font-bold">$5.37</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-6">
+                <div class="bg-[#ede0d4] p-6 rounded-lg shadow-sm ">
+                    <h2 class="text-[#8d6e63] font-bold mb-4 uppercase">Name</h2>
+                    <fieldset>
+                        <legend>Name for order</legend>
+                        <input type="text">
+                    </fieldset>
+                </div>
+                <div class="bg-[#ede0d4] p-6 rounded-lg shadow-sm">
+                    <h2 class="text-[#8d6e63] font-bold mb-2 uppercase">Payment</h2>
+                    <fieldset>
+                        <legend>Card number</legend>
+                        <input type="text">
+                    </fieldset>
+                    
+                    <div class="w-1/2">
+                        <fieldset>
+                            <legend>CCV number</legend>
+                            <input type="text">
+                        </fieldset>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>
